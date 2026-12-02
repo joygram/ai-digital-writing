@@ -1,5 +1,11 @@
 # 오픈소스로 만드는 AI 디지털 글쓰기
 
+## 강연 자료 읽기
+
+- [강연 슬라이드](https://joygram.github.io/ai-digital-writing/)에서 문서 조건을 정하고 근거를 찾아 검증한 뒤 최종 파일로 출력하는 과정을 따라갑니다.
+- [상세 아티클](https://joygram.github.io/ai-digital-writing/lecture-guide.html)에서는 업무 공지 한 건을 예로 들어 DocuMeta, 근거 검색, 검증과 승인에 각기 어떤 역할을 맡기는지 살펴봅니다.
+
+
 <p align="center">
   <img src="assets/product-flow-hero-visual.png" alt="문서 조건과 근거를 연결하고 생성·검증을 거쳐 최종 문서로 이어지는 흐름" width="800">
 </p>
